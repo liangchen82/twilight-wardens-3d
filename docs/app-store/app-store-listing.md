@@ -87,11 +87,11 @@
 
 文件位于 `docs/app-store/screenshots/`。iPhone 与 iPad 两组分别上传到对应设备尺寸；先上传主视觉「极光之上的 3D 塔防」，再上传升级与胜利画面。
 
-| 顺序 | iPhone 6.9 英寸（1320×2868） | iPad 13 英寸（2064×2752） | 画面 |
+| 顺序 | 带灵动岛的 iPhone 中等显示屏（1206×2622） | iPad 13 英寸（2064×2752） | 画面 |
 | --- | --- | --- | --- |
-| 1 | `iphone-6.9-01-hero.png` | `ipad-13-01-hero.png` | 极光之上的 3D 塔防（战斗主视觉） |
-| 2 | `iphone-6.9-02-upgrade.png` | `ipad-13-02-upgrade.png` | 轻点升级，守住每一波（升级面板） |
-| 3 | `iphone-6.9-03-victory.png` | `ipad-13-03-victory.png` | 三波守卫，完美收官（Victory 结算） |
+| 1 | `iphone-6.1-6.3-01-hero.png` | `ipad-13-01-hero.png` | 极光之上的 3D 塔防（战斗主视觉） |
+| 2 | `iphone-6.1-6.3-02-upgrade.png` | `ipad-13-02-upgrade.png` | 轻点升级，守住每一波（升级面板） |
+| 3 | `iphone-6.1-6.3-03-victory.png` | `ipad-13-03-victory.png` | 三波守卫，完美收官（Victory 结算） |
 
 App 预览视频（可选）未提供。
 

@@ -1,7 +1,7 @@
 # 发布到 Apple App Store
 
-> **当前状态**：可上架的 iOS 工程、离线游戏资源、App 图标、商店截图、隐私政策与商店文案已经准备完毕并提交到仓库。  
-> **尚未完成**：在 Mac 上使用你的 Apple 开发者身份签名归档、上传 Build、在 App Store Connect 提交审核。当前自动化运行环境是 Windows，无法访问你的 Mac、Apple ID 或 App Store Connect，这一步必须由你本人完成（或由你提供可远程操作的 Mac 环境）。
+> **当前状态**：已于 2026-12-16 在真实 Mac（Xcode 27.2）上完成归档、分发签名与上传，App Store Connect App ID `6847702257`、Bundle ID `com.liangchen82.twilightwardens`。版本 1.0（Build 1）已提交审核，当前状态为 **等待审核**（提交 ID `831ac470-8542-4209-9b68-94421eb9a155`）。  
+> **尚待完成**：Apple 审核通过后，由开发者手动发布版本；只有发布完成才代表 App 正式上架。
 
 ## 已准备好的内容
 
@@ -15,7 +15,7 @@
 | Mac 归档脚本 | `ios/archive.sh` |
 | App Store 完整文案与问卷建议 | `docs/app-store/app-store-listing.md` |
 | 中英文隐私政策（Markdown + HTML） | `docs/app-store/privacy-policy.md`、`privacy-policy.html` |
-| iPhone 6.9" 截图 ×3（1320×2868） | `docs/app-store/screenshots/iphone-6.9-*.png` |
+| iPhone 6.1/6.3" 截图 ×3（1206×2622） | `docs/app-store/screenshots/iphone-6.1-6.3-*.png` |
 | iPad 13" 截图 ×3（2064×2752） | `docs/app-store/screenshots/ipad-13-*.png` |
 | 第三方许可 | `ios/THIRD_PARTY_NOTICES.md` |
 
@@ -100,7 +100,7 @@ TEAM_ID=你的10位TeamID ./archive.sh
 
 1. 在 App Store Connect 的版本页面 **1.0 Prepare for Submission** 中，从 `docs/app-store/app-store-listing.md` 复制：
    - 推广文字、关键词、描述、What's New
-   - iPhone 6.9" 三张截图与 iPad 13" 三张截图，分别上传到对应尺寸槽位
+   - 带灵动岛的 iPhone（中等显示屏）三张截图与 iPad 13" 三张截图，分别上传到对应尺寸槽位
    - 支持 URL、隐私政策 URL、版权
 2. 在 **App Review Information** 中填写你的真实联系人信息，并粘贴文档中的「审核备注」（记得把邮箱替换为你的邮箱）。
 3. 确认 Build 已选择处理完成的版本；出口合规选择不使用加密（与 Info.plist 的 `ITSAppUsesNonExemptEncryption = NO` 一致）。
