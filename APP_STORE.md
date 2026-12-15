@@ -4,6 +4,8 @@
 > **尚待完成**：Apple 审核通过后，由开发者手动发布版本；只有发布完成才代表 App 正式上架。
 >
 > **中国大陆合规**：安全评估与 AIGC 服务声明均已提交，两项状态均为“有效”。
+>
+> **定价政策**：不做免费游戏，起步价 **US$1.99**。暮光守卫美区当前价 US$1.99（175 个国家或地区，2026-12-16 生效）；账号下其余付费 App 均不低于 US$1.99。
 
 ## 已准备好的内容
 
@@ -35,7 +37,7 @@
 2. **Apple 开发者账号**：付费的 Apple Developer Program 个人会员（你已确认具备）。在 Xcode › Settings › Accounts 中用该 Apple ID 登录。
 3. **Team ID**：登录 [Apple Developer Account](https://developer.apple.com/account)，在 Membership details 中查看 10 位 Team ID。
 4. **默认 Bundle ID**：工程默认使用 `com.liangchen82.twilightwardens`。若该标识不可用，可改成你拥有的反向域名标识；Xcode 会自动为该 Bundle ID 创建 App ID 与描述文件（自动签名）。App Store Connect 的 App 记录必须使用同一个 Bundle ID。
-5. **确认商店信息**：App 名称是否可用（如被占用可改用 `暮光守卫：极光塔防`）、价格（建议免费）、版权署名与审核联系人信息。详见 `docs/app-store/app-store-listing.md`。
+5. **确认商店信息**：App 名称是否可用（如被占用可改用 `暮光守卫：极光塔防`）、价格（**付费制，团队起步价 US$1.99**）、版权署名与审核联系人信息。详见 `docs/app-store/app-store-listing.md`。
 6. **隐私政策公网地址**：在仓库 Settings › Pages 中将 Source 设为 `Deploy from a branch`，分支选 `main`、目录选 `/docs`，保存后访问  
    `https://liangchen82.github.io/twilight-wardens-3d/app-store/privacy-policy.html`。  
    若暂不启用 Pages，可先使用 GitHub 上的 Markdown 页面作为备用 URL（见商店文案文档）。
@@ -71,7 +73,7 @@ open ios/TwilightWardens.xcodeproj
 
 - 主要类别：**游戏 › 策略**
 - 内容分级：按实际问卷填写（轻度卡通/幻想战斗，以问卷结果为准）
-- 价格与销售范围：按你的选择设置；默认建议免费、全部地区
+- 价格与销售范围：**不做免费游戏，起步价 US$1.99**；暮光守卫已设为 US$1.99（全部 175 个国家或地区，美区基准价）
 - App 隐私：选择 **Data Not Collected / 不收集数据**，不进行追踪
 - 隐私政策 URL、支持 URL：见 `docs/app-store/app-store-listing.md`
 
