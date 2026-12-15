@@ -6,6 +6,9 @@
 
 ![暮光守卫游戏截图](docs/preview.png)
 
+> **iOS / App Store**：已准备好离线 iOS 工程、App 图标、商店截图、隐私政策与上架文案。  
+> 构建、签名与提交审核需要在拥有 Apple 开发者账号的 Mac 上完成，详见 [APP_STORE.md](APP_STORE.md)。
+
 ## 立即开始
 
 1. 克隆或下载本仓库。
@@ -89,8 +92,19 @@ python -m http.server 8080
 .
 ├── index.html        # 完整游戏：HTML + CSS + Three.js 逻辑
 ├── README.md
+├── APP_STORE.md      # App Store 上架步骤、签名与提交说明
+├── ios
+│   ├── TwilightWardens.xcodeproj
+│   ├── TwilightWardens/   # SwiftUI + WKWebView 外壳、离线 index.html、图标与隐私清单
+│   ├── archive.sh
+│   ├── ExportOptions.plist
+│   └── THIRD_PARTY_NOTICES.md
 └── docs
-    └── preview.png   # 游戏截图
+    ├── preview.png   # 网页版预览
+    └── app-store
+        ├── privacy-policy.md / .html
+        ├── app-store-listing.md
+        └── screenshots/   # iPhone 6.9" 与 iPad 13" 商店截图
 ```
 
 ## 验证说明
@@ -98,3 +112,4 @@ python -m http.server 8080
 - 已通过 Edge / Chromium 自动化回归，控制台零报错：初始状态与价格、点击/触摸建塔、路径禁建、连续建塔、选中升级与金币不足提示、满级限制、三种塔的自动攻击、冰冻减速 50% 与 2 秒后恢复、受击白闪、炮塔爆炸粒子、0.5 秒金色放置光环、三波敌人配置、Game Over、Victory 与重新开始。
 - 已通过移动设备仿真验证：iPhone 纵向（390×844）与横向（844×390）等尺寸下无页面溢出；双指捏合可缩放镜头且不会误放塔；轻点建塔、轻点选塔、升级及关闭面板均正常；移动端升级面板为位于塔坞上方的底部抽屉，Apple Web App 元信息与内联图标正常注入。
 - 开发环境为 Windows，暂未在真实 iPhone / iPad / Mac 的 Safari 硬件上实测；Apple 设备相关表现基于标准 Web API 与 Chromium 触摸/视口仿真。
+- **iOS 离线版**：`ios/TwilightWardens/index.html` 将 Three.js r168 完整内嵌，在断网浏览器环境中验证了启动、波次战斗、触摸建塔、升级与触感桥接，网络请求为零、控制台零报错。iOS 工程与素材已通过静态校验；真实 Mac 上的 Xcode 编译、签名上传与 Apple 审核尚待账号持有人完成。

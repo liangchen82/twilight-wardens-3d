@@ -1,0 +1,10 @@
+# Xcode / macOS build output and user state
+ios/build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.DS_Store
+
+# Node / local tooling
+node_modules/
+*.log

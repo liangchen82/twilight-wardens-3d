@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f5f9ff">
+<title>暮光守卫 · 隐私政策</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    color: #0b1b31; background: #eef5ff; line-height: 1.75; -webkit-font-smoothing: antialiased;
+    background-image: radial-gradient(900px 480px at 15% 0%, rgba(100, 210, 255, .30), transparent 65%), radial-gradient(900px 600px at 95% 8%, rgba(94, 92, 230, .20), transparent 65%);
+    background-attachment: fixed;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 44px 20px 64px; }
+  .card {
+    background: rgba(255, 255, 255, .82); border: 1px solid rgba(255, 255, 255, .9);
+    border-radius: 28px; padding: 38px 38px 32px;
+    box-shadow: 0 28px 70px rgba(8, 30, 70, .14), 0 2px 8px rgba(8, 30, 70, .06), inset 0 1px 0 #fff;
+    backdrop-filter: blur(22px) saturate(150%); -webkit-backdrop-filter: blur(22px) saturate(150%);
+  }
+  .eyebrow { font-size: 10px; font-weight: 700; letter-spacing: .19em; color: #0a84ff; margin: 0 0 8px; }
+  h1 { font-size: clamp(28px, 5vw, 38px); line-height: 1.2; letter-spacing: -.02em; margin: 0 0 8px; font-weight: 750; }
+  .date { margin: 0 0 25px; color: #64758b; font-size: 13px; font-weight: 550; }
+  h2 { font-size: 18px; line-height: 1.4; margin: 28px 0 8px; font-weight: 700; letter-spacing: -.01em; }
+  p { margin: 8px 0; color: #2c4059; font-size: 15px; }
+  ul { margin: 8px 0 10px; padding-left: 22px; color: #2c4059; font-size: 15px; }
+  li { margin: 6px 0; }
+  strong { color: #0b1b31; font-weight: 700; }
+  a { color: #0071e3; word-break: break-word; text-decoration-thickness: 1px; text-underline-offset: 2px; }
+  .lead { background: rgba(0, 122, 255, .075); border-radius: 16px; padding: 15px 17px; color: #1d4d7e; font-size: 15px; }
+  hr { border: 0; height: 1px; background: rgba(13, 38, 72, .09); margin: 30px 0 24px; }
+  .en { color: #50657e; font-size: 14px; }
+  footer { text-align: center; color: #6f8197; font-size: 12px; margin-top: 20px; }
+  @media (max-width: 520px) { main { padding: 22px 12px 40px; } .card { padding: 26px 20px 24px; border-radius: 24px; } }
+</style>
+</head>
+<body>
+<main>
+  <div class="card">
+    <p class="eyebrow">TWILIGHT WARDENS · PRIVACY</p>
+    <h1>暮光守卫 · 隐私政策</h1>
+    <p class="date">生效日期：2026 年 12 月 16 日</p>
+    <p class="lead">我们重视你的隐私。暮光守卫不收集、不存储、不传输任何个人信息或使用数据。游戏无需注册或登录，不包含广告、分析工具、追踪器或第三方 SDK。</p>
+
+    <h2>1. 我们收集的信息</h2>
+    <p><strong>我们不收集任何信息。</strong></p>
+    <ul>
+      <li>没有账号系统，不要求提供姓名、邮箱、电话号码或其他身份信息。</li>
+      <li>没有广告、统计分析、崩溃上报或行为追踪组件。</li>
+      <li>不读取或上传通讯录、照片、位置、健康数据、设备标识符或任何文件。</li>
+      <li>游戏进度仅保存在设备内存中，关闭应用后即被清除，不会在服务器或云端保存。</li>
+    </ul>
+
+    <h2>2. iOS 版本与设备功能</h2>
+    <p>iOS 版本将游戏内容、字体和 Three.js 程序完整打包在应用内，运行时<strong>不发起任何网络请求</strong>，可离线游玩。</p>
+    <ul>
+      <li><strong>触感反馈：</strong>应用使用系统自带的触感引擎在放置防御塔、升级和受击时提供轻微震动。触感完全在设备本地生成，不涉及数据收集。</li>
+      <li><strong>无需权限：</strong>应用不申请相机、麦克风、定位、通讯录、照片、健康、蓝牙、追踪等系统权限。</li>
+      <li><strong>本地存储：</strong>应用不保存用户资料或使用偏好，亦不会创建持久性 Cookie 或网站数据。</li>
+    </ul>
+
+    <h2>3. 网页版本的说明</h2>
+    <p>本仓库中的网页版本（直接打开 <code>index.html</code> 时）会从 jsDelivr CDN 加载 Three.js r168 库；此时浏览器会向 jsDelivr 发出网络请求。该请求仅用于下载公开的 JavaScript 库，不包含任何用户数据，由 jsDelivr 按其自身隐私政策处理。iOS App Store 版本不依赖该 CDN，不进行此请求。</p>
+
+    <h2>4. 儿童隐私</h2>
+    <p>由于本应用不收集任何个人信息，因此适用于所有年龄段的用户。我们不会在知情情况下收集儿童的个人信息。</p>
+
+    <h2>5. 数据保留与删除</h2>
+    <p>我们没有保存任何个人数据，因此不存在保留、导出或删除个人数据的流程。关闭应用即可清空游戏进度。</p>
+
+    <h2>6. 第三方内容</h2>
+    <p>本应用包含 <a href="https://threejs.org" rel="noopener">Three.js r168</a>（Copyright © 2010-2024 Three.js Authors，MIT License）作为游戏引擎的一部分。Three.js 仅作为本地程序代码运行，不包含联网服务或数据收集功能。</p>
+
+    <h2>7. 政策更新</h2>
+    <p>如本应用未来新增需要收集数据的功能，我们会先更新本隐私政策并在本页面公布。在本政策更新后继续使用应用，即表示你了解更新后的内容。</p>
+
+    <h2>8. 联系我们</h2>
+    <p>如对本隐私政策或本应用的隐私做法有任何疑问，请通过 GitHub Issues 联系我们：<br><a href="https://github.com/liangchen82/twilight-wardens-3d/issues" rel="noopener">https://github.com/liangchen82/twilight-wardens-3d/issues</a></p>
+
+    <hr>
+    <h2>English Summary</h2>
+    <p class="en">Twilight Wardens does not collect, store, or transmit personal information or usage data. The iOS app works fully offline, requires no account, and contains no ads, analytics, trackers, or third-party SDKs. Haptic feedback is generated locally on the device. The web version loads the Three.js library from jsDelivr; the iOS app bundles it locally and makes no network requests. Contact us via GitHub Issues.</p>
+  </div>
+  <footer>暮光守卫 · Twilight Wardens · 最后更新于 2026-12-16</footer>
+</main>
+</body>
+</html>
